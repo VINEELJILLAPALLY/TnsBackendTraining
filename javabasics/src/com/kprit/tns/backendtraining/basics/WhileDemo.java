@@ -1,4 +1,4 @@
-package com.kprit.tns.backendtraining;
+package com.kprit.tns.backendtraining.basics;
 
 public class WhileDemo {
 
